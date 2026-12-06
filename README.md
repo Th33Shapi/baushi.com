@@ -2,7 +2,8 @@
 
 Website for the Baushi Royal Foundation, representing the 13 Ushi Chiefdoms of Luapula Province, Zambia.
 
-Live site: [https://baushi.com](https://baushi.com)
+Live site: [https://baushi.com](https://baushi.com)  
+Previous static site: [https://baushi-royal.web.app](https://baushi-royal.web.app/)
 
 ![Homepage in light mode](screenshots/homepage-light-desktop.jpg)
 
@@ -14,7 +15,7 @@ I rebuilt it as a custom WordPress theme in PHP, CSS, and vanilla JavaScript wit
 
 ## Before and after
 
-| Area | Old static site | Current site |
+| Area | Old static site ([baushi-royal.web.app](https://baushi-royal.web.app/)) | Current site ([baushi.com](https://baushi.com)) |
 | :--- | :--- | :--- |
 | Theme and media size | 424 MB (duplicate folders and unused media) | 15.6 MB |
 | Homepage film | 58.8 MB video loaded upfront | 10.1 MB H.264 (`+faststart`) with poster image and `preload="none"` |
