@@ -5,7 +5,9 @@ Website for the Baushi Royal Foundation, representing the 13 Ushi Chiefdoms of L
 Live site: [https://baushi.com](https://baushi.com)  
 Previous static site: [https://baushi-royal.web.app](https://baushi-royal.web.app/)
 
-![Homepage in light mode](screenshots/homepage-light-desktop.jpg)
+| Previous static site | Rebuilt site |
+| :---: | :---: |
+| ![Previous static homepage](screenshots/before-static-site.jpg) | ![Rebuilt baushi.com homepage](screenshots/after-baushi-com.jpg) |
 
 ## Background
 
