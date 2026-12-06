@@ -5,9 +5,7 @@ Website for the Baushi Royal Foundation, representing the 13 Ushi Chiefdoms of L
 Live site: [https://baushi.com](https://baushi.com)  
 Previous static site: [https://baushi-royal.web.app](https://baushi-royal.web.app/)
 
-| Previous static site | Rebuilt site |
-| :---: | :---: |
-| ![Previous static homepage](screenshots/before-static-site.jpg) | ![Rebuilt baushi.com homepage](screenshots/after-baushi-com.jpg) |
+![Rebuilt baushi.com homepage](screenshots/after-baushi-com.jpg)
 
 ## Background
 
@@ -27,6 +25,22 @@ I rebuilt it as a custom WordPress theme in PHP, CSS, and vanilla JavaScript wit
 | Legacy URLs | Old `.html` links | 35 HTTP 301 redirects mapped to the new WordPress URLs |
 | Analytics | None | Independent Analytics running locally inside wp-admin |
 | Cover framing | Mixed aspect ratios cutting off edges | Unified 16:9 framing across homepage, mini covers, archive cards, and article headers |
+
+## Visual comparison
+
+Full-width views of the previous static layout next to the rebuilt sections on `baushi.com`.
+
+### Previous static site (homepage hero)
+
+![Previous static homepage](screenshots/before-static-site.jpg)
+
+### Previous static site (mission and vision)
+
+![Previous static mission and vision section](screenshots/before-mission.jpg)
+
+### Rebuilt site (charter and key figures)
+
+![Rebuilt charter cards and stats band on baushi.com](screenshots/after-charter-stats.jpg)
 
 ## Dark mode and editorial layout
 
